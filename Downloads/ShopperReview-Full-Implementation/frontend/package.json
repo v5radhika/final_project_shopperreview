@@ -1,0 +1,23 @@
+{
+  "name": "shopperreview-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.9.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.2.2",
+    "tailwindcss": "^3.3.2",
+    "postcss": "^8.4.26",
+    "autoprefixer": "^10.4.15"
+  }
+}

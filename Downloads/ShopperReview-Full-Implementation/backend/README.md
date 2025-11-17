@@ -1,0 +1,1 @@
+Backend implementation: Spring Boot app. Update application.properties with DB credentials and run mvn spring-boot:run
